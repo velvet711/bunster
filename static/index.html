@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mood Music Recommender</title>
+    <link rel="stylesheet" href="/static/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Helvetica+Neue:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="background-layer-1" class="bg-layer active-bg" style="background: linear-gradient(135deg, #CFB4F6, #e9dcfc);"></div>
+    <div id="background-layer-2" class="bg-layer" style="opacity: 0;"></div>
+    <div class="container">
+        <header>
+            <h1>What are we feeling today?</h1>
+        </header>
+        
+        <div class="input-section">
+            <form id="mood-form">
+                <input type="text" id="mood-input" placeholder="e.g. melancholic and spacey..." required autocomplete="off">
+                <div class="buttons">
+                    <button type="submit" id="submit-btn" class="primary-btn">Recommend</button>
+                    <button type="button" id="lucky-btn" class="secondary-btn">I'm Feeling Lucky</button>
+                </div>
+            </form>
+        </div>
+
+        <div id="loading" class="hidden">
+            <div class="spinner"></div>
+            <p>Finding the perfect album...</p>
+        </div>
+
+        <div id="result-section" class="hidden">
+            <div class="glass-card">
+                <div class="album-cover-container">
+                    <img id="album-cover" src="" alt="Album Cover">
+                </div>
+                <div class="album-info">
+                    <h2 id="album-title">Album Title</h2>
+                    <h3 id="album-artist">Artist Name</h3>
+                </div>
+                <div class="result-actions">
+                    <button type="button" id="try-again-btn" class="secondary-btn">Try Again</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
